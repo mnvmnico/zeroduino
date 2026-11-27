@@ -1,0 +1,32 @@
+{
+  "app_name": "ZeroDuino",
+  "package_name": "zeroduino",
+  "version": "0.0.1",
+  "store": {
+    "summary": "Portable Arduino IDE for CardputerZero",
+    "description": "Edit, compile, and upload Arduino sketches directly from your CardputerZero.",
+    "icon": "assets/icon.png",
+    "screenshots": [
+      "assets/screenshot.png"
+    ],
+    "categories": [
+      "Development",
+      "Hardware & IoT"
+    ],
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": true,
+      "additional_hardware": true,
+      "background_service": false,
+      "external_display": false
+    },
+    "author": {
+      "display_name": "Circuito Sincronizado",
+      "github": "tu-usuario-github"
+    },
+    "license": "MIT",
+    "share_code": "ZARD"
+  }
+}
