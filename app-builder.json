@@ -1,6 +1,7 @@
 {
   "app_name": "ZeroDuino",
   "package_name": "zeroduino",
+  "bin_name": "zeroduino",
   "version": "0.0.1",
   "store": {
     "summary": "Portable Arduino IDE for CardputerZero",
